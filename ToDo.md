@@ -1,3 +1,3 @@
 # Git
-## git lfs install
-## .gitatrributes erstellen
+* git lfs install
+* .gitatrributes erstellen
