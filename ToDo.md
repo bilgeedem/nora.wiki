@@ -4,3 +4,4 @@
 
 # SetUp
 * Set Up Meta Quest Developer Hub
+* "After verifying that your device is connected, set up the following tools to assist with connecting, testing, and debugging your device:"
