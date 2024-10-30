@@ -2,5 +2,5 @@
 * git lfs install
 * .gitatrributes erstellen
 
-#SetUp
+# SetUp
 * Set Up Meta Quest Developer Hub
