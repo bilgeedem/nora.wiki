@@ -1,5 +1,5 @@
 # Wie können wir das im Spiel umsetzen?
-## # Story Idee: 
+##  Story Idee: 
 
 -	Gespielt wird in der Rolle von Nora --> Sie ist eine Marionette
 
