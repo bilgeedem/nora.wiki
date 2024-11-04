@@ -2,7 +2,8 @@
 * git lfs install
 * .gitatrributes erstellen
 
-# SetUp
+# SetUp 
+[work on own branch first!!!!!]
 * Set Up Meta Quest Developer Hub
  > "After verifying that your device is connected, set up the following tools to assist with connecting, testing, and debugging your device:"
 * Look what the MetaXR packages are doing 
