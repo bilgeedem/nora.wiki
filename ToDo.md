@@ -5,10 +5,11 @@
 
 * **Meta Quest Developer Hub** runterladen
 
-* Fill the Setup section in the wiki
+
+# Unity
+* watch tutorials / how to make things from the story into unity
+* MetaXR packages anschauen
 
 # Rest
-* watch tutorials / how to make things from the story into unity
-* add a workflow for unity/git stuff
-* MetaXR packages anschauen
+*  add a workflow for unity/git stuff
 
