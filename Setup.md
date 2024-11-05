@@ -19,8 +19,16 @@ and Android SDK & NDK Tools.<br>
 
 2. [Meta XR-Pakete importieren](https://developers.meta.com/horizon/documentation/unity/unity-package-manager)
 > 2.1  Herunterladen und importieren der Packages von dem Unity Asset Store: [meta-xr-all-in-one-sdk](https://assetstore.unity.com/packages/tools/integration/meta-xr-all-in-one-sdk-269657) ; folge den Schritten hier: [Pakete aus dem Unity Asset Store herunterladen und importieren](https://developers.meta.com/horizon/documentation/unity/unity-package-manager#download-and-import-packages-from-the-unity-asset-store)
+
 3. [Set Up Unity For XR Development](https://developers.meta.com/horizon/documentation/unity/unity-project-setup)
-> 3.1 Wichtiger Schritt 1: [Configure project with the Project Setup Tool ](https://developers.meta.com/horizon/documentation/unity/unity-project-setup#configure-project-with-the-project-setup-tool) 
+> 3.1 Wichtiger Schritt 1: [Configure project with the Project Setup Tool ](https://developers.meta.com/horizon/documentation/unity/unity-project-setup#configure-project-with-the-project-setup-tool) <br>
+> 3.2 Wichtiger Schritt 2: [Install the Oculus XR Plugin ](https://developers.meta.com/horizon/documentation/unity/unity-project-setup#install-the-oculus-xr-plugin)<br>
+> 3.3 Wichtiger Schritt 3:[ Set target platform ](https://developers.meta.com/horizon/documentation/unity/unity-project-setup#set-target-platform) <br>
+> * **HINWEIS** ZU 'SET TARGET PLATFORM': "Wähle Development Build (Entwicklungs-Build) aus, um die App zu testen und zu debuggen. _**Wenn du bereit für den abschließenden Build bist, leere den Abschnitt, da er sich auf die App-Leistung auswirken könnte**_." ' <br>
+
+> 3.4 Weitere Settings anpassbar, aber erstmal nicht nötig  
+
+
 4. [Set Up Your Device](https://developers.meta.com/horizon/documentation/unity/unity-env-device-setup)
 5. [Set Up Meta Quest Developer Hub](https://developers.meta.com/horizon/documentation/unity/unity-quickstart-mqdh)
 
