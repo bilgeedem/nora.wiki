@@ -1,5 +1,6 @@
 
 # SetUp 
+* Jeder muss das folgende ausführen : `git lfs install`
 
 * Tool, dass das Verbinden, Testen und Debuggen des Geräts erleichtern: ****Meta Quest Link****
 
