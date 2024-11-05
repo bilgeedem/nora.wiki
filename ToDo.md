@@ -3,11 +3,11 @@
 * .gitatrributes erstellen
 
 # SetUp 
-[work on own branch first!!!!!]
+
 * Tools, die das Verbinden, Testen und Debuggen des Geräts erleichtern [zunächst nicht nötig ?]:
 > https://developers.meta.com/horizon/documentation/unity/unity-env-device-setup#enable-adb
 > https://developers.meta.com/horizon/documentation/unity/unity-env-device-setup#download-and-install-link
-
+* Meta Quest Developer Hub [zunächst nicht nötig?]
 * Fill the Setup section in the wiki
 
 # Rest
