@@ -8,6 +8,23 @@
 4.  Activate your license key
 5.  Install Editor Version  [2022.3.50f1 LTS/Long Time Support]
 
+# Restliches Setup
+1. [Before You Begin](https://developers.meta.com/horizon/documentation/unity/unity-before-you-begin)
+
+> 1.1 Meta Developer Account Erstellen [Facebook account nötig] <br>
+> 1.2 Meta Horizon App installieren [IOS/Android]<br>
+> 1.3 Unity Hub öffnen → Install Android Build Support, OpenJDK, 
+and Android SDK & NDK Tools.<br>
+> 1.4 Create Project<br>
+
+2. [Meta XR-Pakete importieren](https://developers.meta.com/horizon/documentation/unity/unity-package-manager)
+> 2.1  Herunterladen und importieren der Packages von dem Unity Asset Store: [meta-xr-all-in-one-sdk](https://assetstore.unity.com/packages/tools/integration/meta-xr-all-in-one-sdk-269657) ; folge den Schritten hier: [Pakete aus dem Unity Asset Store herunterladen und importieren](https://developers.meta.com/horizon/documentation/unity/unity-package-manager#download-and-import-packages-from-the-unity-asset-store)
+3. [Set Up Unity For XR Development](https://developers.meta.com/horizon/documentation/unity/unity-project-setup)
+> 3.1 Wichtiger Schritt 1: [Configure project with the Project Setup Tool ](https://developers.meta.com/horizon/documentation/unity/unity-project-setup#configure-project-with-the-project-setup-tool) 
+4. [Set Up Your Device](https://developers.meta.com/horizon/documentation/unity/unity-env-device-setup)
+5. [Set Up Meta Quest Developer Hub](https://developers.meta.com/horizon/documentation/unity/unity-quickstart-mqdh)
+
+
 # GIT - LFS
 "Git LFS, or Git large file storage, is an open source Git extension used to manage large files and binary files in a separate ”LFS store.” Git large file storage keeps Git repositories at a manageable size."
 1. Remote zum lokalen Repo hinzufügen:<br>
