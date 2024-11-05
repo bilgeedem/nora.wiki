@@ -10,7 +10,6 @@
 * Fill the Setup section in the wiki
 
 # Rest
-* Add elif as collaborator
 * watch tutorials / how to make things from the story into unity
 * add a workflow for unity/git stuff
 
