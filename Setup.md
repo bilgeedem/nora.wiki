@@ -18,7 +18,7 @@ and Android SDK & NDK Tools.<br>
 > 1.4 Create Project<br>
 
 2. [Meta XR-Pakete importieren](https://developers.meta.com/horizon/documentation/unity/unity-package-manager)
-> 2.1  Herunterladen und importieren der Packages von dem Unity Asset Store: [meta-xr-all-in-one-sdk](https://assetstore.unity.com/packages/tools/integration/meta-xr-all-in-one-sdk-269657) ; folge den Schritten hier: [Pakete aus dem Unity Asset Store herunterladen und importieren](https://developers.meta.com/horizon/documentation/unity/unity-package-manager#download-and-import-packages-from-the-unity-asset-store)
+> 2.1  Herunterladen und importieren der Packages von dem Unity Asset Store: [meta-xr-all-in-one-sdk](https://assetstore.unity.com/packages/tools/integration/meta-xr-all-in-one-sdk-269657) ; <br> folge den Schritten hier: [Pakete aus dem Unity Asset Store herunterladen und importieren](https://developers.meta.com/horizon/documentation/unity/unity-package-manager#download-and-import-packages-from-the-unity-asset-store)
 
 3. [Set Up Unity For XR Development](https://developers.meta.com/horizon/documentation/unity/unity-project-setup)
 > 3.1 Wichtiger Schritt 1: [Configure project with the Project Setup Tool ](https://developers.meta.com/horizon/documentation/unity/unity-project-setup#configure-project-with-the-project-setup-tool) <br>
