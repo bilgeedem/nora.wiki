@@ -31,6 +31,7 @@ and Android SDK & NDK Tools.<br>
 
 4. [Set Up Your Device](https://developers.meta.com/horizon/documentation/unity/unity-env-device-setup)
 5. [Set Up Meta Quest Developer Hub](https://developers.meta.com/horizon/documentation/unity/unity-quickstart-mqdh)
+> "Der Meta Quest Developer Hub (MQDH) ist ein Desktop-Begleittool, das die App-Entwicklung für Meta Quest-Headsets optimiert."
 
 
 # GIT - LFS
