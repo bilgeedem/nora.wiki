@@ -2,9 +2,6 @@
 # SetUp 
 * Jeder muss das folgende ausführen : `git lfs install`
 
-* **Meta Quest Developer Hub** runterladen
-
-
 # Unity
 * watch tutorials / how to make things from the story into unity
 * MetaXR packages anschauen
