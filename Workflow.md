@@ -1,1 +1,2 @@
- 1
+ ## Get Project Localy
+`git clone `
