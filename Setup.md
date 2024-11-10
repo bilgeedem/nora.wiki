@@ -12,7 +12,7 @@
 
 > 1.1 Meta Developer Account Erstellen [Facebook account nötig] <br>
 > 1.2 Meta Horizon App installieren [IOS/Android]<br>
-> 1.3 Unity Hub öffnen → **Add modules:** Install Android Build Support, OpenJDK, 
+> 1.3 Unity Hub öffnen → Auf das Einstellung Symbol von Editor Version drauf → **Add modules:** Install Android Build Support, OpenJDK, 
 and Android SDK & NDK Tools.<br>
 > 1.4 Create Project<br>
 
