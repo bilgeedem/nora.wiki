@@ -6,14 +6,14 @@
 2.  Unlock **Unity Student** 
 3.  Download Unity 
 4.  Activate your license key
-5.  Install Editor Version  [2022.3.50f1 LTS/Long Time Support]
+5.  Install Editor Version  **[2022.3.50f1 LTS/Long Time Support]**[2022.3.50f1 LTS/Long Time Support]
 
 # Restliches Setup
 1. [Before You Begin](https://developers.meta.com/horizon/documentation/unity/unity-before-you-begin)
 
 > 1.1 Meta Developer Account Erstellen [Facebook account nötig] <br>
 > 1.2 Meta Horizon App installieren [IOS/Android]<br>
-> 1.3 Unity Hub öffnen → Install Android Build Support, OpenJDK, 
+> 1.3 Unity Hub öffnen → **Add modules:**Add modules: Install Android Build Support, OpenJDK, 
 and Android SDK & NDK Tools.<br>
 > 1.4 Create Project<br>
 
