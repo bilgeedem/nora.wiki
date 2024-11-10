@@ -40,3 +40,5 @@ and Android SDK & NDK Tools.<br>
 2. .gitatrributes erstellen:<br>
 `git lfs track “*.psd”`
 3. Alle Dateitypen hinzufügen: [.gitattributes for Unity3D with git-lfs](https://gist.github.com/Srfigie/77b5c15bc5eb61733a74d34d10b3ed87)
+
+# Blender Objekte
