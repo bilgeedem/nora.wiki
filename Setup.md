@@ -41,3 +41,7 @@ and Android SDK & NDK Tools.<br>
 `git lfs track “*.psd”`
 3. Alle Dateitypen hinzufügen: [.gitattributes for Unity3D with git-lfs](https://gist.github.com/Srfigie/77b5c15bc5eb61733a74d34d10b3ed87)
 
+# Learn how to use MetaXR Package:
+* [How to Interact in XR - Meta Interaction SDK Part 1](https://www.youtube.com/watch?v=4kGD8q5kEx8&t=1s)
+* [How to Interact in XR - Meta Interaction SDK Part 2](https://www.youtube.com/watch?v=OaPQPY_wuzk)
+
