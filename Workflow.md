@@ -12,7 +12,7 @@
 8. `git push origin branchName` //Änderungen vom lokalen (PC) zum remote (GitHub) branch
 9. **Auf Github** unter Branches ein `Pull request` öffnen
 10. **NUR** Wenn mit der Branch alles in Ordnung ist (meist muss noch `git rebase master` + `git push origin branchName` durchgeführt werden), kann die Branch `branchName`in den `master`gemerged werden 
-11. // **Nachdem kontrolliert wurde, dass alles in Ordnung ist** wird der merge ausgeführt ( ausgefüht direkt auf **Auf Github**)
+11. // **Nachdem kontrolliert wurde, dass alles in Ordnung ist** wird der merge ausgeführt ( ausgeführt direkt auf **Auf Github**)
 12. `git checkout master`//wechsel wieder in den master branch
 13.  `git pull origin master` //zieh dir die neuesten Änderungen (die durch das mergen enstanden sind) auf deinen lokalen master
 14. //Wieder beim 4. Punkt anfangen
