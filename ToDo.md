@@ -9,14 +9,6 @@
 # Rest
 *  add a workflow for unity/git stuff
 
-# What to do bis 13.11.2024
-
-
-->	Sophie: Prototyp Figur modellieren <br>
-->	Souzan: Den Raum modellieren 	<br>
-  	Beide nach kostenlosen Assets gucken was passen gucken<br>
-->	Bilge: Setup Metaquest link✅<br> 
-->	Der Rest: YouTube Tutorial nachmachen, um in Unity rein zu kommen (VR und 3 Objekte Fokus)
 
 
 
