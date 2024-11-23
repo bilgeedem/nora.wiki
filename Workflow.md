@@ -4,6 +4,7 @@
 3. In Unity Hub : Add project from Disk 
 > ![image](https://github.com/user-attachments/assets/c51d0f8b-9691-4f24-9128-52de7d907346)
 ### GIT Workflow: 
+> !Im Terminal im Projekt Verzeichnis sein z.B. `C:\Users\Anwender\nora>` 
 4. `git checkout -b branchName` //erstelle eigene Branch
 5. //An eigenen Aufgaben auf eigener branch arbeiten (z.B. Scenen erstellen; 3D Modelle in Assets Folder hinzufügen...)
 6. `git add .` // **Alle** gemachten Änderungen für den Commit hinzufügen
