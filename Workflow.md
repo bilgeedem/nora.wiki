@@ -10,7 +10,7 @@
 6. `git add .` // **Alle** gemachten Änderungen für den Commit hinzufügen
 7. `git commit -m "Commit Message"` //Änderungen speichern und diese Änderungen mit einer kurzen Commit Message beschreiben
 8. `git push origin branchName` //Änderungen vom lokalen (PC) zum remote (GitHub) branch
-9. **Auf Github** unter Branches ein `Pull request` öffnen
+9. (Wenn man keine Änderungen mehr machen will auf der Branch)**Auf Github** unter Branches ein `Pull request` öffnen
 10. **NUR** Wenn mit der Branch alles in Ordnung ist (meist muss noch `git rebase master` + `git push origin branchName` durchgeführt werden), kann die Branch `branchName`in den `master`gemerged werden 
 11. // **Nachdem kontrolliert wurde, dass alles in Ordnung ist** wird der merge ausgeführt ( ausgeführt direkt auf **Auf Github**)
 12. `git checkout master`//wechsel wieder in den master branch
