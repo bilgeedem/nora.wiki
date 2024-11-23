@@ -8,7 +8,7 @@
 4. `git checkout -b branchName` //erstelle eigene Branch
 5. //An eigenen Aufgaben auf eigener branch arbeiten (z.B. Scenen erstellen; 3D Modelle in Assets Folder hinzufügen...)
 6. `git add .` // **Alle** gemachten Änderungen für den Commit hinzufügen
-7. `git commit -m "Commit Message"` //Änderungen speichern
+7. `git commit -m "Commit Message"` //Änderungen speichern und diese Änderungen mit einer kurzen Commit Message beschreiben
 8. `git push origin branchName` //Änderungen vom lokalen (PC) zum remote (GitHub) branch
 9. **Auf Github** unter Branches ein `Pull request` öffnen
 10. **NUR** Wenn mit der Branch alles in Ordnung ist (meist muss noch `git rebase master` durchgeführt werden), kann die Branch `branchName`in den `master`gemerged werden 
