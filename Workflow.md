@@ -7,5 +7,5 @@
 > [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf) <br>
 ### Important and Helpful Git commands 
 `git`
-# Blender Objekte
+# Assets / 3D Modells
 1. 
