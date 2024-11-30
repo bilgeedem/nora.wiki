@@ -24,3 +24,6 @@
 ### Helpful Link:
 > [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf) <br>
 
+# Import Blender Models
+* [Export 3D models to Unity | Blender FBX settings](https://www.youtube.com/watch?v=dQWHU8yDpAo&list=LL&index=3&t=71s)
+
