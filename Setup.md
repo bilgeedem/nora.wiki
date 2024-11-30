@@ -47,7 +47,7 @@ and Android SDK & NDK Tools.<br>
 
 ### How To Import Sample Scenes: 
 * Select one of the sub packages, such as Meta XR Interaction SDK. 
-* Go to Samlpes 
+* Go to Samples
 * Import the Samples
 ![image](https://github.com/user-attachments/assets/6bbea77b-b757-4676-8bce-a1a40d54cd64)
 
