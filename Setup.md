@@ -45,3 +45,10 @@ and Android SDK & NDK Tools.<br>
 * [How to Interact in XR - Meta Interaction SDK Part 1](https://www.youtube.com/watch?v=4kGD8q5kEx8&t=1s)
 * [How to Interact in XR - Meta Interaction SDK Part 2](https://www.youtube.com/watch?v=OaPQPY_wuzk)
 
+### How To Import Sample Scenes: 
+* Select one of the sub packages, such as Meta XR Interaction SDK. 
+* Go to Samlpes 
+* Import the Samples
+![image](https://github.com/user-attachments/assets/6bbea77b-b757-4676-8bce-a1a40d54cd64)
+
+
