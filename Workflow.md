@@ -26,4 +26,5 @@
 
 # Import Blender Models into Unity
 * [Export 3D models to Unity | Blender FBX settings](https://www.youtube.com/watch?v=dQWHU8yDpAo&list=LL&index=3&t=71s)
+* [How to EXPORT MATERIALS from Blender to Unity 2023 ](https://www.youtube.com/watch?v=yloupOUjMOA)
 
