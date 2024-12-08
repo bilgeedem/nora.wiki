@@ -10,7 +10,7 @@
 * Collidor for walking
 * Walking/Moving
 * Klicking on pic-frames
-* Narration at beginning
+* Narration at beginning: yellowish untertitel or audio or both
 * Being able to change Scene after i clicked on pic-frames
 
 
