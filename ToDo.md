@@ -10,6 +10,7 @@
 * Being able to change Scene after i clicked on pic-frames
 * Mehr Objekte/ Wände anpassen
 * Build File Austestet 
+erstell backup
 
 
 
