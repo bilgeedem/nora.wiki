@@ -5,7 +5,7 @@
 # Flur Scene
 
 * Klicking on pic-frames⭕
-* Narration at beginning: yellowish untertitel or audio or both
+* Narration at beginning
 * Being able to change Scene after i clicked on pic-frames
 * Mehr Objekte/ Wände anpassen
 
