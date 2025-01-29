@@ -4,6 +4,7 @@
 
 # Flur Scene
 
+* putting everything we have together 
 * Klicking on pic-frames⭕
 * Narration at beginning
 * Being able to change Scene after i clicked on pic-frames
