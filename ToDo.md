@@ -1,14 +1,8 @@
-
-# SetUp 
-* Jeder muss das folgende ausführen : `git lfs install`✅
-
-# Flur Scene
-
+* copy your branch and work on that copy
 * putting everything we have together 
-* Klicking on pic-frames⭕
-* Narration at beginning
+* Klicking on pic-frames
 * Being able to change Scene after i clicked on pic-frames
-* Mehr Objekte/ Wände anpassen
+
 
 * Build File Austesten 
 * erstell backup
