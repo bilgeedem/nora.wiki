@@ -1,6 +1,6 @@
 * copy your branch and work on that copy
 * putting everything we have together 
-* Klicking on pic-frames
+* Ask for the Pics;Klicking on pic-frames
 * Being able to change Scene after i clicked on pic-frames
 
 
