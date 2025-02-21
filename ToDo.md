@@ -8,7 +8,9 @@
 * erstell backup
 
 
-# Start Menu
+# What should be implemented
+
+*Start Menue [something simple/just a start button]
 
 
 
