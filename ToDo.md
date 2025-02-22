@@ -4,12 +4,11 @@
 2. Piano failed
 3. Malbuch failed
 4. Brief ??
-* Ask for the Pics;Klicking on pic-frames
+* Klicking on pic-frames
 * Being able to change Scene back
 
 
-* Build File Austesten 
-* erstell backup +  video
+* Build File + video
 
 
 # What should be implemented
