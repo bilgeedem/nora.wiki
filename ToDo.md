@@ -1,9 +1,9 @@
 * copy your branch and work on that copy✅
 * putting everything we have together 
 1. Living Room✅
-2. Piano
-3. Malbuch
-4. Brief
+2. Piano failed
+3. Malbuch failed
+4. Brief ??
 * Ask for the Pics;Klicking on pic-frames
 * Being able to change Scene after i clicked on pic-frames
 
