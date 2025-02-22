@@ -1,6 +1,6 @@
 * copy your branch and work on that copy✅
 * putting everything we have together 
-1. Living Room
+1. Living Room✅
 2. Piano
 3. Malbuch
 4. Brief
