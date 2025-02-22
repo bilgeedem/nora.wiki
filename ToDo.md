@@ -9,7 +9,7 @@
 
 
 * Build File Austesten 
-* erstell backup
+* erstell backup +  video
 
 
 # What should be implemented
