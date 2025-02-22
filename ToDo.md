@@ -5,7 +5,7 @@
 3. Malbuch failed
 4. Brief ??
 * Ask for the Pics;Klicking on pic-frames
-* Being able to change Scene after i clicked on pic-frames
+* Being able to change Scene back
 
 
 * Build File Austesten 
