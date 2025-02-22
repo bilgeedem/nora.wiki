@@ -15,6 +15,7 @@
 # What should be implemented
 
 *Start Menue [something simple/just a start button]
+*End Scene
 
 
 
